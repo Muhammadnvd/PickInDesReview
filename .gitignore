@@ -4,12 +4,9 @@ npm-debug.log*
 .yarn*
 .pnp.*
 .idea/
-.vscode/
 .DS_Store
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Runtime data and backups
@@ -29,3 +26,7 @@ tmp-pack2/
 tmp-*.zip
 tmp-*.obj
 tmp-*.mtl
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
